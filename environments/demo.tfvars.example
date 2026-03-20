@@ -1,0 +1,15 @@
+###############################################################################
+# environments/demo.tfvars.example
+# Demo profile for low-cost portfolio deployments.
+###############################################################################
+
+aws_region     = "ca-central-1"
+project_name   = "fleetlane-lite"
+environment    = "demo"
+instance_type  = "t2.micro"
+ssh_public_key = "ssh-rsa AAAAB3...your-key-here...== user@host"
+github_repo    = "https://github.com/amiine-snoussi/fleetlane-lite.git"
+
+# Recommended: lock access to your workstation IP
+ssh_allowed_cidrs        = ["YOUR_IP/32"]
+monitoring_allowed_cidrs = ["YOUR_IP/32"]

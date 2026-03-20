@@ -1,0 +1,15 @@
+###############################################################################
+# environments/prod.tfvars.example
+# Production-style profile (example only; adapt to your org/security needs).
+###############################################################################
+
+aws_region     = "ca-central-1"
+project_name   = "fleetlane-lite"
+environment    = "prod"
+instance_type  = "t2.micro"
+ssh_public_key = "ssh-rsa AAAAB3...your-key-here...== user@host"
+github_repo    = "https://github.com/amiine-snoussi/fleetlane-lite.git"
+
+# Always restrict ingress ranges in production deployments
+ssh_allowed_cidrs        = ["YOUR_OFFICE_OR_VPN_IP/32"]
+monitoring_allowed_cidrs = ["YOUR_OFFICE_OR_VPN_IP/32"]
